@@ -1,0 +1,62 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1764405379225,
+      "tag": "0000_red_nocturne",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1764405428941,
+      "tag": "0001_productive_switch",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1764471041218,
+      "tag": "0002_square_molten_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1764491995215,
+      "tag": "0003_amazing_psylocke",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1764497913534,
+      "tag": "0004_heavy_silverclaw",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1764634559228,
+      "tag": "0005_fantastic_nuke",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1764641669965,
+      "tag": "0006_unknown_fallen_one",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "5",
+      "when": 1764807795043,
+      "tag": "0007_regular_havok",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  
+  /* Custom Cyberpunk Colors */
+  --color-neon-green: #00FF41;
+  --color-neon-red: #FF0055;
+  --color-neon-cyan: #00F0FF;
+  --color-dark-bg: #050505;
+  --color-dark-surface: #0A0A0A;
+}
+
+:root {
+  /* Cyberpunk Noir Theme - Default Dark */
+  --background: oklch(0.05 0 0); /* #050505 - Almost Black */
+  --foreground: oklch(0.85 0.05 140); /* Light Greenish Grey */
+  
+  --card: oklch(0.1 0 0); /* #1A1A1A - Dark Grey */
+  --card-foreground: oklch(0.85 0.05 140);
+  
+  --popover: oklch(0.08 0 0);
+  --popover-foreground: oklch(0.85 0.05 140);
+  
+  --primary: oklch(0.7 0.2 140); /* #00FF41 - Terminal Green */
+  --primary-foreground: oklch(0.1 0.1 140); /* Dark Green Text */
+  
+  --secondary: oklch(0.2 0 0); /* Dark Grey Surface */
+  --secondary-foreground: oklch(0.9 0 0); /* White Text */
+  
+  --muted: oklch(0.15 0 0);
+  --muted-foreground: oklch(0.5 0 0);
+  
+  --accent: oklch(0.2 0.1 140); /* Dark Green Accent */
+  --accent-foreground: oklch(0.9 0.1 140); /* Light Green Text */
+  
+  --destructive: oklch(0.6 0.25 20); /* #FF0055 - Neon Red */
+  --destructive-foreground: oklch(1 0 0);
+  
+  --border: oklch(0.2 0 0);
+  --input: oklch(0.2 0 0);
+  --ring: oklch(0.7 0.2 140); /* Green Ring */
+  
+  --radius: 0rem; /* Sharp edges for Cyberpunk feel */
+  
+  --chart-1: oklch(0.7 0.2 140); /* Green */
+  --chart-2: oklch(0.6 0.25 20); /* Red */
+  --chart-3: oklch(0.7 0.2 200); /* Cyan */
+  --chart-4: oklch(0.8 0.1 80); /* Yellow */
+  --chart-5: oklch(0.6 0.2 300); /* Purple */
+  
+  --sidebar: oklch(0.08 0 0);
+  --sidebar-foreground: oklch(0.7 0.1 140);
+  --sidebar-primary: oklch(0.7 0.2 140);
+  --sidebar-primary-foreground: oklch(0.1 0.1 140);
+  --sidebar-accent: oklch(0.15 0.05 140);
+  --sidebar-accent-foreground: oklch(0.9 0.1 140);
+  --sidebar-border: oklch(0.2 0 0);
+  --sidebar-ring: oklch(0.7 0.2 140);
+}
+
+.dark {
+  /* Same as root since default is dark */
+  --background: oklch(0.05 0 0);
+  --foreground: oklch(0.85 0.05 140);
+  --card: oklch(0.1 0 0);
+  --card-foreground: oklch(0.85 0.05 140);
+  --popover: oklch(0.08 0 0);
+  --popover-foreground: oklch(0.85 0.05 140);
+  --primary: oklch(0.7 0.2 140);
+  --primary-foreground: oklch(0.1 0.1 140);
+  --secondary: oklch(0.2 0 0);
+  --secondary-foreground: oklch(0.9 0 0);
+  --muted: oklch(0.15 0 0);
+  --muted-foreground: oklch(0.5 0 0);
+  --accent: oklch(0.2 0.1 140);
+  --accent-foreground: oklch(0.9 0.1 140);
+  --destructive: oklch(0.6 0.25 20);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.2 0 0);
+  --input: oklch(0.2 0 0);
+  --ring: oklch(0.7 0.2 140);
+  --sidebar: oklch(0.08 0 0);
+  --sidebar-foreground: oklch(0.7 0.1 140);
+  --sidebar-primary: oklch(0.7 0.2 140);
+  --sidebar-primary-foreground: oklch(0.1 0.1 140);
+  --sidebar-accent: oklch(0.15 0.05 140);
+  --sidebar-accent-foreground: oklch(0.9 0.1 140);
+  --sidebar-border: oklch(0.2 0 0);
+  --sidebar-ring: oklch(0.7 0.2 140);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-mono; /* Monospace font for technical feel */
+    background-image: 
+      linear-gradient(rgba(0, 255, 65, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 255, 65, 0.03) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+  
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--background);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 0px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+  }
+}
+
+@layer components {
+  .container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .flex {
+    min-height: 0;
+    min-width: 0;
+  }
+
+  @media (min-width: 640px) {
+    .container {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .container {
+      padding-left: 2rem;
+      padding-right: 2rem;
+      max-width: 1400px; /* Wider container for dashboard */
+    }
+  }
+  
+  /* Cyberpunk Utility Classes */
+  .cyber-border {
+    @apply border border-primary/30 relative;
+  }
+  
+  .cyber-border::before {
+    content: '';
+    @apply absolute top-0 left-0 w-2 h-2 border-t-2 border-l-2 border-primary;
+  }
+  
+  .cyber-border::after {
+    content: '';
+    @apply absolute bottom-0 right-0 w-2 h-2 border-b-2 border-r-2 border-primary;
+  }
+  
+  .glitch-text {
+    @apply relative inline-block;
+    animation: glitch 3s infinite;
+  }
+  
+  .glitch-text::before,
+  .glitch-text::after {
+    content: attr(data-text);
+    @apply absolute top-0 left-0 w-full h-full opacity-80;
+  }
+  
+  .glitch-text::before {
+    @apply text-neon-red -translate-x-[2px];
+    clip-path: polygon(0 0, 100% 0, 100% 45%, 0 45%);
+    animation: glitch-anim-1 2.5s infinite linear alternate-reverse;
+  }
+  
+  .glitch-text::after {
+    @apply text-neon-cyan translate-x-[2px];
+    clip-path: polygon(0 80%, 100% 20%, 100% 100%, 0 100%);
+    animation: glitch-anim-2 3s infinite linear alternate-reverse;
+  }
+  
+  @keyframes glitch {
+    0% { transform: translate(0); }
+    20% { transform: translate(-2px, 2px); }
+    40% { transform: translate(-2px, -2px); }
+    60% { transform: translate(2px, 2px); }
+    80% { transform: translate(2px, -2px); }
+    100% { transform: translate(0); }
+  }
+  
+  @keyframes glitch-anim-1 {
+    0% { clip-path: inset(20% 0 80% 0); }
+    20% { clip-path: inset(60% 0 10% 0); }
+    40% { clip-path: inset(40% 0 50% 0); }
+    60% { clip-path: inset(80% 0 5% 0); }
+    80% { clip-path: inset(10% 0 70% 0); }
+    100% { clip-path: inset(30% 0 20% 0); }
+  }
+  
+  @keyframes glitch-anim-2 {
+    0% { clip-path: inset(10% 0 60% 0); }
+    20% { clip-path: inset(30% 0 20% 0); }
+    40% { clip-path: inset(70% 0 10% 0); }
+    60% { clip-path: inset(20% 0 50% 0); }
+    80% { clip-path: inset(50% 0 30% 0); }
+    100% { clip-path: inset(0% 0 80% 0); }
+  }
+  
+  .scanline {
+    @apply w-full h-[2px] bg-primary/20 absolute top-0 left-0 pointer-events-none z-50 animate-[scan_3s_linear_infinite];
+    box-shadow: 0 0 10px rgba(0, 255, 65, 0.5);
+  }
+  
+  @keyframes scan {
+    0% { top: 0%; opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { top: 100%; opacity: 0; }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "query": "SELECT id, JSON_LENGTH(contacts) as num_contacts, contacts FROM forensic_captures WHERE contacts IS NOT NULL AND JSON_LENGTH(contacts) > 0 LIMIT 1",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2VpsgifsfRJkHVz.846e611fc19c --database 75KFZMLUnLYm8uS7ma8suw --execute SELECT id, JSON_LENGTH(contacts) as num_contacts, contacts FROM forensic_captures WHERE contacts IS NOT NULL AND JSON_LENGTH(contacts) > 0 LIMIT 1",
+  "rows": [
+    {
+      "id": "1",
+      "num_contacts": "2",
+      "contacts": "[{\"name\": \"Test Contact 1\", \"tel\": \"+5588999999999\"}, {\"name\": \"Test Contact 2\", \"tel\": \"+5588888888888\"}]"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tnum_contacts\tcontacts\n1\t2\t[{\"name\": \"Test Contact 1\", \"tel\": \"+5588999999999\"}, {\"name\": \"Test Contact 2\", \"tel\": \"+5588888888888\"}]\n",
+  "stderr": "",
+  "execution_time_ms": 49
+}

@@ -1,0 +1,15 @@
+{
+  "query": "SELECT id, contacts, CHAR_LENGTH(contacts) as contacts_length FROM forensic_captures WHERE contacts IS NOT NULL AND CHAR_LENGTH(contacts) > 10 LIMIT 1",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2VpsgifsfRJkHVz.846e611fc19c --database 75KFZMLUnLYm8uS7ma8suw --execute SELECT id, contacts, CHAR_LENGTH(contacts) as contacts_length FROM forensic_captures WHERE contacts IS NOT NULL AND CHAR_LENGTH(contacts) > 10 LIMIT 1",
+  "rows": [
+    {
+      "id": "1",
+      "contacts": "[{\"name\": \"Test Contact 1\", \"tel\": \"+5588999999999\"}, {\"name\": \"Test Contact 2\", \"tel\": \"+5588888888888\"}]",
+      "contacts_length": "106"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tcontacts\tcontacts_length\n1\t[{\"name\": \"Test Contact 1\", \"tel\": \"+5588999999999\"}, {\"name\": \"Test Contact 2\", \"tel\": \"+5588888888888\"}]\t106\n",
+  "stderr": "",
+  "execution_time_ms": 870
+}

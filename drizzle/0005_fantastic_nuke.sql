@@ -1,0 +1,1 @@
+ALTER TABLE `forensic_captures` MODIFY COLUMN `cameraImage` longtext;

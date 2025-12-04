@@ -1,0 +1,1 @@
+ALTER TABLE `investigations` MODIFY COLUMN `type` enum('osint','ip_tracking','exif_analysis','cpf') NOT NULL;

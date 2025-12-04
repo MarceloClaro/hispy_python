@@ -1,0 +1,8 @@
+{
+  "query": "INSERT INTO forensic_captures (token, ip_address, latitude, longitude, accuracy, device_info, camera_image, contacts, sms_messages, captured_at) VALUES ('TEST_SHERLOCK_001', '177.37.186.121', -4.9667, -39.0167, 10.5, '{\"userAgent\": \"Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36\", \"platform\": \"Android\"}', 'https://picsum.photos/400/300', '[{\"name\": \"João Silva\", \"phone\": \"85999999999\"}, {\"name\": \"Maria Santos\", \"phone\": \"85988888888\"}]', '[]', NOW());",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2VpsgifsfRJkHVz.846e611fc19c --database 75KFZMLUnLYm8uS7ma8suw --execute INSERT INTO forensic_captures (token, ip_address, latitude, longitude, accuracy, device_info, camera_image, contacts, sms_messages, captured_at) VALUES ('TEST_SHERLOCK_001', '177.37.186.121', -4.9667, -39.0167, 10.5, '{\"userAgent\": \"Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36\", \"platform\": \"Android\"}', 'https://picsum.photos/400/300', '[{\"name\": \"João Silva\", \"phone\": \"85999999999\"}, {\"name\": \"Maria Santos\", \"phone\": \"85988888888\"}]', '[]', NOW());",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1054 (42S22) at line 1: Unknown column 'token' in 'field list'"
+  ]
+}
